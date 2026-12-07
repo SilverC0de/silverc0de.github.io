@@ -372,7 +372,8 @@
 <rect class="level-1" x="612" y="66" width="10" height="10" rx="2" fill="#a3cbab"><title>2026-12-03</title></rect>
 <rect class="level-1" x="612" y="78" width="10" height="10" rx="2" fill="#a3cbab"><title>2026-12-04</title></rect>
 <rect class="level-1" x="612" y="90" width="10" height="10" rx="2" fill="#a3cbab"><title>2026-12-05</title></rect>
-<rect class="level-0" x="624" y="18" width="10" height="10" rx="2" fill="#f2f2f2"><title>2026-12-06</title></rect>
+<rect class="level-1" x="624" y="18" width="10" height="10" rx="2" fill="#a3cbab"><title>2026-12-06</title></rect>
+<rect class="level-0" x="624" y="30" width="10" height="10" rx="2" fill="#f2f2f2"><title>2026-12-07</title></rect>
 <text x="36" y="11">Jan</text>
 <text x="96" y="11">Feb</text>
 <text x="144" y="11">Mar</text>
